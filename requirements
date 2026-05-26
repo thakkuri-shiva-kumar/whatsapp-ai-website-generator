@@ -1,0 +1,11 @@
+flask
+twilio
+requests
+groq
+python-dotenv
+deep-translator
+SpeechRecognition
+pydub
+
+
+

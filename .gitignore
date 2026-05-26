@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+.env
+generated_sites/
+.vscode/
+.idea/
+.netlify/
+*.pyc
